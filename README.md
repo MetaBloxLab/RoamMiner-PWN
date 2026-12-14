@@ -13,3 +13,5 @@ python3 roam_miner_pwn.py <IP> <password>
 > **Note:** After running the script, the `root` password will set to `ZhangYan`.
 
 Python 3.8+, standard library only.
+
+Check release page to have fun.
