@@ -8,6 +8,7 @@ Roots MetaBlox / DePINLabs **Rainier MAX60 and Baker MAX30** — both models are
 
 ```sh
 python3 roam_miner_pwn.py <IP> <password>
+```
 
 > **Note:** After running the script, the `root` password will set to `ZhangYan`.
 
